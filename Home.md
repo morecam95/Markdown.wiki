@@ -1,4 +1,4 @@
-Welcome to the Markdown wiki!
+## Skins más caras del Counter Strike: Global Ofensive
 
 [Page 1](Page%201)
 
